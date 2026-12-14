@@ -6,9 +6,9 @@
 
 <a href="https://noxfabric.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noxfabric/noxfabric/main/profile/assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/noxfabric/noxfabric/main/profile/assets/banner-light.svg">
-    <img alt="NoxFabric. The fabric of what's next." src="https://raw.githubusercontent.com/noxfabric/noxfabric/main/profile/assets/banner-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noxfabric/noxfabric/main/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/noxfabric/noxfabric/main/assets/banner-light.svg">
+    <img alt="NoxFabric. The fabric of what's next." src="https://raw.githubusercontent.com/noxfabric/noxfabric/main/assets/banner-dark.svg" width="100%">
   </picture>
 </a>
 
@@ -27,8 +27,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noxfabric/noxfabric/main/profile/assets/divider-dark.svg">
-  <img alt="" src="https://raw.githubusercontent.com/noxfabric/noxfabric/main/profile/assets/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noxfabric/noxfabric/main/assets/divider-dark.svg">
+  <img alt="" src="https://raw.githubusercontent.com/noxfabric/noxfabric/main/assets/divider-light.svg" width="100%">
 </picture>
 
 ## ▚ What we do
@@ -133,8 +133,8 @@ That's the whole idea.
 
 <a href="https://noxfabric.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noxfabric/.github/main/profile/assets/footer-dark.svg">
-    <img alt="Built after dark. noxfabric.com" src="https://raw.githubusercontent.com/noxfabric/.github/main/profile/assets/footer-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noxfabric/noxfabric/main/assets/footer-dark.svg">
+    <img alt="Built after dark. noxfabric.com" src="https://raw.githubusercontent.com/noxfabric/noxfabric/main/assets/footer-light.svg" width="100%">
   </picture>
 </a>
 
